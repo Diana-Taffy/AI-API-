@@ -328,7 +328,7 @@ DASHBOARD_TEMPLATE = """<!DOCTYPE html>
         </div>
 
         <div class="footer">
-            Model API Verifier v1.0.0 | 数据支持: https://api.taffcloud.xyz
+            Taffy API Verifier v1.0.0 | 数据支持: https://api.taffcloud.xyz
         </div>
     </div>
 

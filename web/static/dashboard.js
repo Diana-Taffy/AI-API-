@@ -287,7 +287,7 @@ function handleSSEData(data) {
             loadHistory();
             break;
         case 'report_url':
-            window.open(data.url, '_blank');
+            window.location.href = data.url;
             break;
         default:
             log('[?] 未知消息: ' + JSON.stringify(data), 'info');
@@ -377,7 +377,7 @@ function loadHistory() {
                 '<div class="meta">' + escapeHtml(item.timestamp) + ' | ' + escapeHtml(item.base_url) + '</div></div>' +
                 '<div class="score">' + escapeHtml(item.score) + '分' +
                 ' <span style="font-size:12px;font-weight:400;color:#64748b;">(' + escapeHtml(item.risk_level) + ')</span></div>' +
-                '<div class="actions"><a class="view-link" href="/report/' + encodeURIComponent(item.report_file) + '" target="_blank">查看报告</a></div>' +
+                '<div class="actions"><a class="view-link" href="/report/' + encodeURIComponent(item.report_file) + '">查看报告</a></div>' +
                 '</div>';
         }
         list.innerHTML = html;
